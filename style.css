@@ -1,0 +1,12 @@
+*{
+    background-color: black;
+    color: white;
+}
+h1{
+    background-color: green;
+}
+p{
+    background-color: cadetblue;
+    font-size: 20px;
+    font-style: italic;
+}
